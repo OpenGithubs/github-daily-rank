@@ -1,4 +1,4 @@
-## 2026.11.28 最佳开源项目🔝:portwatch-vi
+## 2026.11.29 最佳开源项目🔝:portwatch-vi
 
 <h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">关注社区</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
@@ -15,14 +15,14 @@
 - **喜欢分享&关注开源, +微信: open_github**
 
 
-> 🏆2026.11.28日榜最佳项目:4lwayz/portwatch-vi  
+> 🏆2026.11.29日榜最佳项目:4lwayz/portwatch-vi  
 - 开源地址：https://github.com/4lwayz/portwatch-vi
 - 📅 开源时间：2026-11-25
 - ⭐ 总星标数量：5457⭐
 - 🔺 日Star增长量：1679⭐
 - 📝 项目描述: Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.28 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.29 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 | 排名        |  项目名      | Star⭐       | 今日增长量   |
 |------------|------------|---------------|---------------- |
@@ -33,13 +33,13 @@
 | 5 |  [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)| 10.1k  | 🔺567 |
 | 6 |  [superdesigndev/treg](https://github.com/superdesigndev/treg)| 9.5k  | 🔺557 |
 | 7 |  [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)| 8.9k  | 🔺463 |
-| 8 |  [intel/intel-one-mono](https://github.com/intel/intel-one-mono)| 10.7k  | 🔺427 |
+| 8 |  [intel/intel-one-mono](https://github.com/intel/intel-one-mono)| 11.1k  | 🔺365 |
 | 9 |  [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)| 4.2k  | 🔺342 |
 | 10 |  [xcl-dev/xcl](https://github.com/xcl-dev/xcl)| 8.6k  | 🔺312 |
 
 **注**: 数据统计参见github:https://github.com/OpenGithubs/github-daily-rank
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.28 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.29 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 
 <h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">1.  https://github.com/4lwayz/portwatch-vi</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
@@ -114,10 +114,10 @@
 
 <h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">8. 字体库 https://github.com/intel/intel-one-mono</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：10.7k
-- 🔺 日增长数量：427⭐
-- 🔺 上周增长数量：428⭐
-- 🔺 上月增长数量：517⭐
+- ⭐ 总星标数量：11.1k
+- 🔺 日增长数量：365⭐
+- 🔺 上周增长数量：792⭐
+- 🔺 上月增长数量：879⭐
 - 📅 开源时间：2023-04-12
 - 📝 项目描述：Intel One Mono font repository
 
