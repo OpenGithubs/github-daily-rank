@@ -1,4 +1,4 @@
-## 2026.11.30 最佳开源项目🔝:portwatch-vi
+## 2026.12.01 最佳开源项目🔝:portwatch-vi
 
 <h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">关注社区</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
@@ -15,132 +15,131 @@
 - **喜欢分享&关注开源, +微信: open_github**
 
 
-> 🏆2026.11.30日榜最佳项目:4lwayz/portwatch-vi  
+> 🏆2026.12.01日榜最佳项目:4lwayz/portwatch-vi  
 - 开源地址：https://github.com/4lwayz/portwatch-vi
 - 📅 开源时间：2026-11-25
-- ⭐ 总星标数量：5457⭐
-- 🔺 日Star增长量：1679⭐
+- ⭐ 总星标数量：8048⭐
+- 🔺 日Star增长量：2591⭐
 - 📝 项目描述: Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.30 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.12.01 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 | 排名        |  项目名      | Star⭐       | 今日增长量   |
 |------------|------------|---------------|---------------- |
-| 1 |  [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)| 5.5k  | 🔺1679 |
-| 2 |  [Marvisak/VIctory](https://github.com/Marvisak/VIctory)| 13.2k  | 🔺759 |
-| 3 |  [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)| 16.8k  | 🔺756 |
-| 4 |  [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)| 8.4k  | 🔺632 |
-| 5 |  [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)| 10.1k  | 🔺567 |
-| 6 |  [superdesigndev/treg](https://github.com/superdesigndev/treg)| 9.5k  | 🔺557 |
-| 7 |  [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)| 8.9k  | 🔺463 |
-| 8 |  [intel/intel-one-mono](https://github.com/intel/intel-one-mono)| 11.1k  | 🔺365 |
-| 9 |  [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)| 4.2k  | 🔺342 |
-| 10 |  [xcl-dev/xcl](https://github.com/xcl-dev/xcl)| 8.6k  | 🔺312 |
+| 1 |  [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)| 8k  | 🔺2591 |
+| 2 |  [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)| 12.6k  | 🔺2439 |
+| 3 |  [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)| 4.5k  | 🔺2362 |
+| 4 |  [nexu-io/opengame](https://github.com/nexu-io/opengame)| 4.5k  | 🔺2290 |
+| 5 |  [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)| 15.2k  | 🔺1985 |
+| 6 |  [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)| 10.4k  | 🔺1915 |
+| 7 |  [Reukix/Reloc](https://github.com/Reukix/Reloc)| 4.5k  | 🔺1872 |
+| 8 |  [ubiquitarianism/leonida](https://github.com/ubiquitarianism/leonida)| 4.2k  | 🔺1694 |
+| 9 |  [tailscale/tailcat](https://github.com/tailscale/tailcat)| 11.3k  | 🔺1111 |
+| 10 |  [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)| 5.3k  | 🔺1091 |
 
 **注**: 数据统计参见github:https://github.com/OpenGithubs/github-daily-rank
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.30 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.12.01 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 
 <h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">1.  https://github.com/4lwayz/portwatch-vi</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：5.5k
-- 🔺 日增长数量：1679⭐
-- 🔺 上周增长数量：2710⭐
-- 🔺 上月增长数量：2710⭐
+- ⭐ 总星标数量：8k
+- 🔺 日增长数量：2591⭐
+- 🔺 上周增长数量：5301⭐
+- 🔺 上月增长数量：5301⭐
 - 📅 开源时间：2026-11-25
 - 📝 项目描述：Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2.  https://github.com/Marvisak/VIctory</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2.  https://github.com/erkamyaman/rust-anything</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：13.2k
-- 🔺 日增长数量：759⭐
-- 🔺 上周增长数量：2031⭐
-- 🔺 上月增长数量：2031⭐
-- 📅 开源时间：2026-11-25
-- 📝 项目描述：An attempt at running GTA VI on PC
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">3.  https://github.com/zhouxiaoka/autoclip</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：16.8k
-- 🔺 日增长数量：756⭐
-- 🔺 上周增长数量：5717⭐
-- 🔺 上月增长数量：7533⭐
-- 📅 开源时间：2025-07-08
-- 📝 项目描述：AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">4.  https://github.com/kunkundi/crossdesk</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：8.4k
-- 🔺 日增长数量：632⭐
-- 🔺 上周增长数量：3366⭐
-- 🔺 上月增长数量：3968⭐
-- 📅 开源时间：2026-08-31
-- 📝 项目描述：A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">5.  https://github.com/erkamyaman/rust-anything</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：10.1k
-- 🔺 日增长数量：567⭐
-- 🔺 上周增长数量：6829⭐
-- 🔺 上月增长数量：6829⭐
+- ⭐ 总星标数量：12.6k
+- 🔺 日增长数量：2439⭐
+- 🔺 上周增长数量：9268⭐
+- 🔺 上月增长数量：9268⭐
 - 📅 开源时间：2026-11-19
 - 📝 项目描述：Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
 
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">6.  https://github.com/superdesigndev/treg</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">3.  https://github.com/alesha-pro/llm.asm</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：9.5k
-- 🔺 日增长数量：557⭐
-- 🔺 上周增长数量：980⭐
-- 🔺 上月增长数量：4531⭐
-- 📅 开源时间：2026-07-15
-- 📝 项目描述：OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">7.  https://github.com/magnitudedev/magnitude</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：8.9k
-- 🔺 日增长数量：463⭐
-- 🔺 上周增长数量：982⭐
-- 🔺 上月增长数量：2270⭐
-- 📅 开源时间：2026-06-12
-- 📝 项目描述：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- ⭐ 总星标数量：4.5k
+- 🔺 日增长数量：2362⭐
+- 🔺 上周增长数量：2362⭐
+- 🔺 上月增长数量：2362⭐
+- 📅 开源时间：2026-11-28
+- 📝 项目描述：Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
 
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">8. 字体库 https://github.com/intel/intel-one-mono</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">4.  https://github.com/nexu-io/opengame</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：11.1k
-- 🔺 日增长数量：365⭐
-- 🔺 上周增长数量：792⭐
-- 🔺 上月增长数量：879⭐
-- 📅 开源时间：2023-04-12
-- 📝 项目描述：Intel One Mono font repository
+- ⭐ 总星标数量：4.5k
+- 🔺 日增长数量：2290⭐
+- 🔺 上周增长数量：2290⭐
+- 🔺 上月增长数量：2290⭐
+- 📅 开源时间：2026-11-28
+- 📝 项目描述：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
 
-    ![](https://discoverhub.cn/image/repo/R_kgDOJVlcBg.jpg)
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">9.  https://github.com/AFK-surf/xnulinux</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">5.  https://github.com/google-labs-code/stitch-skills</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：15.2k
+- 🔺 日增长数量：1985⭐
+- 🔺 上周增长数量：4862⭐
+- 🔺 上月增长数量：6758⭐
+- 📅 开源时间：2026-01-17
+- 📝 项目描述：A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">6.  https://github.com/kunkundi/crossdesk</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：10.4k
+- 🔺 日增长数量：1915⭐
+- 🔺 上周增长数量：4996⭐
+- 🔺 上月增长数量：5869⭐
+- 📅 开源时间：2026-08-31
+- 📝 项目描述：A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">7.  https://github.com/Reukix/Reloc</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：4.5k
+- 🔺 日增长数量：1872⭐
+- 🔺 上周增长数量：1872⭐
+- 🔺 上月增长数量：1872⭐
+- 📅 开源时间：2026-11-29
+- 📝 项目描述：iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">8.  https://github.com/ubiquitarianism/leonida</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
 - ⭐ 总星标数量：4.2k
-- 🔺 日增长数量：342⭐
-- 🔺 上周增长数量：895⭐
-- 🔺 上月增长数量：895⭐
-- 📅 开源时间：2026-11-25
-- 📝 项目描述：XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
+- 🔺 日增长数量：1694⭐
+- 🔺 上周增长数量：1878⭐
+- 🔺 上月增长数量：1878⭐
+- 📅 开源时间：2026-11-26
+- 📝 项目描述：A continuation of Leonida, the Xbox > PC port interface for GTA VI
 
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">10.  https://github.com/xcl-dev/xcl</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">9.  https://github.com/tailscale/tailcat</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：8.6k
-- 🔺 日增长数量：312⭐
-- 🔺 上周增长数量：796⭐
-- 🔺 上月增长数量：796⭐
-- 📅 开源时间：2026-11-25
-- 📝 项目描述：Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
+- ⭐ 总星标数量：11.3k
+- 🔺 日增长数量：1111⭐
+- 🔺 上周增长数量：1203⭐
+- 🔺 上月增长数量：2977⭐
+- 📅 开源时间：2024-10-30
+- 📝 项目描述：like netcat, but over Tailscale's data plane, without Tailscale's control plane
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">10.  https://github.com/EL4CTEO/fast-anything</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：5.3k
+- 🔺 日增长数量：1091⭐
+- 🔺 上周增长数量：2205⭐
+- 🔺 上月增长数量：2205⭐
+- 📅 开源时间：2026-11-24
+- 📝 项目描述：Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 
 
 ---
@@ -151,10 +150,7 @@
 <center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
 <center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-/photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-</span><center>
-open_github</center>
+>
 <br/>
 <center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
