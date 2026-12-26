@@ -1,4 +1,4 @@
-## 2026.12.24 最佳开源项目🔝:blood
+## 2026.12.25 最佳开源项目🔝:opensky
 
 <h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">关注社区</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
@@ -15,94 +15,54 @@
 - **喜欢分享&关注开源, +微信: open_github**
 
 
-> 🏆2026.12.24日榜最佳项目:anomalyco/blood  
-- 开源地址：https://github.com/anomalyco/blood
-- 📅 开源时间：2026-12-16
-- ⭐ 总星标数量：9346⭐
-- 🔺 日Star增长量：2710⭐
-- 📝 项目描述: A stupidly fast language for building anything.
+> 🏆2026.12.25日榜最佳项目:saadkamal/opensky  
+- 开源地址：https://github.com/saadkamal/opensky
+- 📅 开源时间：2026-12-17
+- ⭐ 总星标数量：8452⭐
+- 🔺 日Star增长量：652⭐
+- 📝 项目描述: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.12.24 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.12.25 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 | 排名        |  项目名      | Star⭐       | 今日增长量   |
 |------------|------------|---------------|---------------- |
-| 1 |  [anomalyco/blood](https://github.com/anomalyco/blood)| 9.3k  | 🔺2710 |
-| 2 |  [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)| 11.2k  | 🔺781 |
-| 3 |  [huamidev/GestaltX](https://github.com/huamidev/GestaltX)| 11k  | 🔺695 |
-| 4 |  [21ar/open-ui](https://github.com/21ar/open-ui)| 4.1k  | 🔺668 |
-| 5 |  [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)| 12.5k  | 🔺435 |
-| 6 |  [saadkamal/opensky](https://github.com/saadkamal/opensky)| 7.8k  | 🔺431 |
-| 7 |  [Bndrwe/bob](https://github.com/Bndrwe/bob)| 3.8k  | 🔺386 |
-| 8 |  [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release)| 3.6k  | 🔺379 |
-| 9 |  [azakhary/humanoit](https://github.com/azakhary/humanoit)| 7.5k  | 🔺372 |
-| 10 |  [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)| 8k  | 🔺366 |
+| 1 |  [saadkamal/opensky](https://github.com/saadkamal/opensky)| 8.5k  | 🔺652 |
+| 2 |  [21ar/open-ui](https://github.com/21ar/open-ui)| 4.5k  | 🔺410 |
+| 3 |  [Bndrwe/bob](https://github.com/Bndrwe/bob)| 3.8k  | 🔺386 |
+| 4 |  [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)| 11.6k  | 🔺361 |
+| 5 |  [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast)| 11k  | 🔺360 |
+| 6 |  [huamidev/GestaltX](https://github.com/huamidev/GestaltX)| 11.4k  | 🔺332 |
+| 7 |  [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)| 10.7k  | 🔺324 |
+| 8 |  [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)| 12.8k  | 🔺302 |
+| 9 |  [lymvista/DeskDive](https://github.com/lymvista/DeskDive)| 6.1k  | 🔺300 |
+| 10 |  [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)| 10.4k  | 🔺283 |
 
 **注**: 数据统计参见github:https://github.com/OpenGithubs/github-daily-rank
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.12.24 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.12.25 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">1.  https://github.com/anomalyco/blood</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">1.  https://github.com/saadkamal/opensky</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：9.3k
-- 🔺 日增长数量：2710⭐
-- 🔺 上周增长数量：6987⭐
-- 🔺 上月增长数量：7284⭐
-- 📅 开源时间：2026-12-16
-- 📝 项目描述：A stupidly fast language for building anything.
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2.  https://github.com/jonathanmuller/NoModem</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：11.2k
-- 🔺 日增长数量：781⭐
-- 🔺 上周增长数量：9082⭐
-- 🔺 上月增长数量：9082⭐
-- 📅 开源时间：2026-12-19
-- 📝 项目描述：LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">3.  https://github.com/huamidev/GestaltX</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：11k
-- 🔺 日增长数量：695⭐
-- 🔺 上周增长数量：1145⭐
-- 🔺 上月增长数量：6388⭐
-- 📅 开源时间：2026-11-11
-- 📝 项目描述：An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">4.  https://github.com/21ar/open-ui</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：4.1k
-- 🔺 日增长数量：668⭐
-- 🔺 上周增长数量：1492⭐
-- 🔺 上月增长数量：1492⭐
-- 📅 开源时间：2026-12-23
-- 📝 项目描述：A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">5.  https://github.com/deepseek-ai/3FS</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：12.5k
-- 🔺 日增长数量：435⭐
-- 🔺 上周增长数量：1923⭐
-- 🔺 上月增长数量：2031⭐
-- 📅 开源时间：2025-02-27
-- 📝 项目描述： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">6.  https://github.com/saadkamal/opensky</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：7.8k
-- 🔺 日增长数量：431⭐
-- 🔺 上周增长数量：5030⭐
-- 🔺 上月增长数量：5030⭐
+- ⭐ 总星标数量：8.5k
+- 🔺 日增长数量：652⭐
+- 🔺 上周增长数量：3848⭐
+- 🔺 上月增长数量：5682⭐
 - 📅 开源时间：2026-12-17
 - 📝 项目描述：The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">7.  https://github.com/Bndrwe/bob</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2.  https://github.com/21ar/open-ui</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：4.5k
+- 🔺 日增长数量：410⭐
+- 🔺 上周增长数量：1902⭐
+- 🔺 上月增长数量：1902⭐
+- 📅 开源时间：2026-12-23
+- 📝 项目描述：A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">3.  https://github.com/Bndrwe/bob</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
 - ⭐ 总星标数量：3.8k
 - 🔺 日增长数量：386⭐
@@ -112,34 +72,74 @@
 - 📝 项目描述：A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
 
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">8.  https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">4.  https://github.com/jonathanmuller/NoModem</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：3.6k
-- 🔺 日增长数量：379⭐
-- 🔺 上周增长数量：1065⭐
-- 🔺 上月增长数量：1065⭐
-- 📅 开源时间：2026-12-22
-- 📝 项目描述：Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides
-
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">9.  https://github.com/azakhary/humanoit</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：7.5k
-- 🔺 日增长数量：372⭐
-- 🔺 上周增长数量：5399⭐
-- 🔺 上月增长数量：5399⭐
+- ⭐ 总星标数量：11.6k
+- 🔺 日增长数量：361⭐
+- 🔺 上周增长数量：9443⭐
+- 🔺 上月增长数量：9443⭐
 - 📅 开源时间：2026-12-19
-- 📝 项目描述：Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+- 📝 项目描述：LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">10.  https://github.com/ACE-Music/ACE-Music-V1-Flash</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">5.  https://github.com/abue-ammar/tinycast</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：8k
-- 🔺 日增长数量：366⭐
-- 🔺 上周增长数量：5107⭐
-- 🔺 上月增长数量：5349⭐
-- 📅 开源时间：2026-12-15
-- 📝 项目描述：ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+- ⭐ 总星标数量：11k
+- 🔺 日增长数量：360⭐
+- 🔺 上周增长数量：531⭐
+- 🔺 上月增长数量：1654⭐
+- 📅 开源时间：2026-06-29
+- 📝 项目描述：A native macOS launcher built for productivity. Fast, lightweight, and open source.
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">6.  https://github.com/huamidev/GestaltX</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：11.4k
+- 🔺 日增长数量：332⭐
+- 🔺 上周增长数量：1422⭐
+- 🔺 上月增长数量：5254⭐
+- 📅 开源时间：2026-11-11
+- 📝 项目描述：An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">7.  https://github.com/anthropics/claude-code-action</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：10.7k
+- 🔺 日增长数量：324⭐
+- 🔺 上周增长数量：388⭐
+- 🔺 上月增长数量：843⭐
+- 📅 开源时间：2025-05-19
+- 📝 项目描述：
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">8.  https://github.com/deepseek-ai/3FS</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：12.8k
+- 🔺 日增长数量：302⭐
+- 🔺 上周增长数量：2225⭐
+- 🔺 上月增长数量：2323⭐
+- 📅 开源时间：2025-02-27
+- 📝 项目描述： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">9.  https://github.com/lymvista/DeskDive</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：6.1k
+- 🔺 日增长数量：300⭐
+- 🔺 上周增长数量：3872⭐
+- 🔺 上月增长数量：3872⭐
+- 📅 开源时间：2026-12-18
+- 📝 项目描述：Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.
+
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">10.  https://github.com/QuixiAI/nvdriver</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：10.4k
+- 🔺 日增长数量：283⭐
+- 🔺 上周增长数量：1070⭐
+- 🔺 上月增长数量：6399⭐
+- 📅 开源时间：2026-12-02
+- 📝 项目描述：Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 
 
 ---
@@ -150,7 +150,7 @@
 <center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
 <center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-""></span><center>
+center>
 n style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
 <center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
